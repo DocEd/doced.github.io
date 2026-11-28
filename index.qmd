@@ -1,7 +1,7 @@
 ---
 title: "Ed Palmer"
 subtitle: |
-  Doctor in Anaesthetics & Intensive Care Medicine, R enthusiast, Dad.
+  Doctor in Anaesthetics & Intensive Care Medicine, R enthusiast
 image: /assets/images/profile.jpg
 about:
   template: solana
