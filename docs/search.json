@@ -4,7 +4,7 @@
     "href": "presentations.html",
     "title": "Presentations",
     "section": "",
-    "text": "RENOVATE Trial\n\n\nOr… an introduction to Bayesian learning\n\n\n\nacute respiratory failure\n\n\nintensive care medicine\n\n\nstatistics\n\n\nbayesian\n\n\n\nIntended audience: Hospital clinicians. A soft introduction to non-inferiority trials, bayesian analysis and dynamic borrowing using the RENOVTE trial as an example paper.\n\n\n\n\n\nMay 23, 2025\n\n\nEd Palmer\n\n\n\n\n\n\n\n\n\n\n\n\nSepsis Hysteria: Part II\n\n\nA practical approach to getting it right\n\n\n\nsepsis\n\n\nintensive care medicine\n\n\n\nIntended audience: Foundation Doctors. Part II of series that conceptualises sepsis as a heterogenous and complex syndrome. I introduce the concepts of the microbial zoo, the early diagnosis paradox and the diagnostic void.\n\n\n\n\n\nJan 28, 2025\n\n\nEd Palmer\n\n\n\n\n\n\nNo matching items"
+    "text": "RENOVATE Trial\n\n\nOr… an introduction to Bayesian learning\n\n\n\nacute respiratory failure\n\nintensive care medicine\n\nstatistics\n\nbayesian\n\n\n\n\nIntended audience: Hospital clinicians. A soft introduction to non-inferiority trials, bayesian analysis and dynamic borrowing using the RENOVTE trial as an example paper.\n\n\n\n\n\n\nMay 23, 2025\n\n\nEd Palmer\n\n\n\n\n\n\n\n\n\n\n\n\nSepsis Hysteria: Part II\n\n\nA practical approach to getting it right\n\n\n\nsepsis\n\nintensive care medicine\n\n\n\n\nIntended audience: Foundation Doctors. Part II of series that conceptualises sepsis as a heterogenous and complex syndrome. I introduce the concepts of the microbial zoo, the early diagnosis paradox and the diagnostic void.\n\n\n\n\n\n\nJan 28, 2025\n\n\nEd Palmer\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "presentations/2025-05-23-RENOVATE/index.html#learning-objectives-housekeeping",
@@ -200,7 +200,7 @@
     "href": "index.html",
     "title": "Ed Palmer",
     "section": "",
-    "text": "I am a doctor working in anaesthesia and intensive care medicine based in the UK in London. My research background is in the reuse of routinely collected longitudinal healthcare data for research. My interests are directed towards research goals that may be challenging to meet under traditional frameworks because anticipated effect sizes are very small, that it is too expensive to run a classical trial, or there are concerns over equipoise. My PhD investigated the safe limits—including addressing intrinsic biases—of these resources. This ties with my clinical interest in sepsis, where my research took steps towards a better understanding of “time zero” and the association between physiological trajectories and outcomes in sepsis.\nI often get asked to share my slides or notes on various topics ranging from journal clubs to medical education. So I have started to collate these resources here to share more directly. This is mostly aiming to be a collection of less formal work that would not necessitate a journal submission. Topics are likely to include those that I feel would benefit from being researched more deeply, being written down, and hence being open to criticism and comment. I welcome discussion of any of the ideas published here.\nAs a past fellow of the Software Sustainability Institute, I am a strong proponent of open data, reproducible research and free1 and open software. When I am not tinkering with ventilators or R, I try to spend as much time as possible with my wonderful partner and children."
+    "text": "I am a consultant in anaesthesia and intensive care medicine based in London, UK. My research background is in the reuse of routinely collected longitudinal healthcare data for research. My interests are directed towards research goals that may be challenging to meet under traditional frameworks because anticipated effect sizes are very small, that it is too expensive to run a classical trial, or there are concerns over equipoise. My PhD investigated the safe limits—including addressing intrinsic biases—of these resources. This ties with my clinical interest in sepsis, where my research took steps towards a better understanding of “time zero” and the association between physiological trajectories and outcomes in sepsis.\nI started my lab, The Data Science Breakfast Club as a way to bring together and support like minded individuals, improve local patient care using data informed methods, and engage with research in a positive way.\nThe lab group name “The Data Science Breakfast Club” is a loving nod to my long time friend and mentor Prof. Steve Harris, who started a club by the same name more than a decade ago. It was through meeting Steve that my love for this subject florished, and in many respects, this is my attempt at paying it forward.\nI often get asked to share my slides or notes on various topics ranging from journal clubs to medical education. So I have started to collate some of these resources here to share more directly. This is mostly aiming to be a collection of less formal work that would either not necessitate a journal submission, or is not yet ready for one. Topics are likely to include those that I feel would benefit from being researched more deeply and being written down. I invite discussion, criticism and comment on any of the ideas published here.\nAs a past fellow of the Software Sustainability Institute, I am a strong proponent of open data, reproducible research and free1 and open software."
   },
   {
     "objectID": "index.html#education",
@@ -214,7 +214,7 @@
     "href": "index.html#interests",
     "title": "Ed Palmer",
     "section": "Interests",
-    "text": "Interests\n\nResearch methods\nTrials in Intensive Care Medicine\nStatistical literacy in medicine\nRunning"
+    "text": "Interests\n\nResearch methods\nTrials in Intensive Care Medicine\nStatistical literacy in medicine\nRunning\nScience fiction"
   },
   {
     "objectID": "index.html#footnotes",
@@ -270,14 +270,14 @@
     "href": "presentations/2025-01-27-sepsis-hysteria-part-ii/index.html#pathophysiology",
     "title": "Sepsis Hysteria: Part II",
     "section": "Pathophysiology",
-    "text": "Pathophysiology\n\n\nIt’s… complicated\nDAMPS and PAMPS\nVasoplegia and mitochondrial failure"
+    "text": "Pathophysiology\n\nIt’s… complicated\nDAMPS and PAMPS\nVasoplegia and mitochondrial failure"
   },
   {
     "objectID": "presentations/2025-01-27-sepsis-hysteria-part-ii/index.html#immune-and-cellular",
     "href": "presentations/2025-01-27-sepsis-hysteria-part-ii/index.html#immune-and-cellular",
     "title": "Sepsis Hysteria: Part II",
     "section": "Immune and Cellular",
-    "text": "Immune and Cellular\n\n\nPathogen associated molecular patterns (PAMPs): well conserved foreign cellular apparatus e.g. endotoxin (lipopolysaccharide).\nIdentification of PAMPs by: dendritic cells, macrophages etc.\nPattern recognition receptors (PRRs); toll-like receptors\nInflammatory mediators are released: TNF-alpha, IL-1 and IL-6.\nThese recruit and activate polymorphonuclear leukocytes (PMNLs).\nPMNLs arrive at the site of infection to release inflammatory mediators designed to kill foreign microbes.\nDamage associated molecular patterns (DAMPs): host material like mitochondrial DNA released during cellular injury (“friendly fire”).\nPRRs assemble into molecular complexes: inflammasomes\nInflammasomes involved in secretion of the highly potent cytokines IL-1\\(\\beta\\) and IL-18 (triggering cellular apoptosis)"
+    "text": "Immune and Cellular\n\nPathogen associated molecular patterns (PAMPs): well conserved foreign cellular apparatus e.g. endotoxin (lipopolysaccharide).\nIdentification of PAMPs by: dendritic cells, macrophages etc.\nPattern recognition receptors (PRRs); toll-like receptors\nInflammatory mediators are released: TNF-alpha, IL-1 and IL-6.\nThese recruit and activate polymorphonuclear leukocytes (PMNLs).\nPMNLs arrive at the site of infection to release inflammatory mediators designed to kill foreign microbes.\nDamage associated molecular patterns (DAMPs): host material like mitochondrial DNA released during cellular injury (“friendly fire”).\nPRRs assemble into molecular complexes: inflammasomes\nInflammasomes involved in secretion of the highly potent cytokines IL-1\\(\\beta\\) and IL-18 (triggering cellular apoptosis)"
   },
   {
     "objectID": "presentations/2025-01-27-sepsis-hysteria-part-ii/index.html#immune-and-cellular-1",
@@ -326,7 +326,7 @@
     "href": "presentations/2025-01-27-sepsis-hysteria-part-ii/index.html#sepsis-as-a-syndrome",
     "title": "Sepsis Hysteria: Part II",
     "section": "Sepsis as a Syndrome",
-    "text": "Sepsis as a Syndrome\n\n\nNot always immediately clear if a severe infection is sepsis\nSepsis is not a single disease\nExtremely heterogeneous\nUnified by common themes\nThe microbial zoo:\n\nPredators: Group A Strep, Staphylococcus Aureus, Neisseria meningitidis\nCohabitants: Lot’s of others"
+    "text": "Sepsis as a Syndrome\n\nNot always immediately clear if a severe infection is sepsis\nSepsis is not a single disease\nExtremely heterogeneous\nUnified by common themes\nThe microbial zoo:\n\nPredators: Group A Strep, Staphylococcus Aureus, Neisseria meningitidis\nCohabitants: Lot’s of others"
   },
   {
     "objectID": "presentations/2025-01-27-sepsis-hysteria-part-ii/index.html#paradox-of-early-treatment",
@@ -445,6 +445,6 @@
     "href": "posts.html",
     "title": "My Blog",
     "section": "",
-    "text": "Randomised Controlled Trials: Anything But Fragile\n\n\n\n\n\n\nstatistics\n\n\n\nA critique of the fragility index, where I argue that it is merely a transformation of the p-value and thus does not provide additional insight into the validity of randomized controlled trials. Through simulations, I demonstrate that the fragility index reflects study characteristics like effect size and power, rather than the robustness of the study’s findings.\n\n\n\n\n\nJul 29, 2022\n\n\nEd Palmer\n\n\n\n\n\n\nNo matching items"
+    "text": "Randomised Controlled Trials: Anything But Fragile\n\n\n\nstatistics\n\n\n\n\nA critique of the fragility index, where I argue that it is merely a transformation of the p-value and thus does not provide additional insight into the validity of randomized controlled trials. Through simulations, I demonstrate that the fragility index reflects study characteristics like effect size and power, rather than the robustness of the study’s findings.\n\n\n\n\n\n\nJul 29, 2022\n\n\nEd Palmer\n\n\n\n\n\nNo matching items"
   }
 ]
